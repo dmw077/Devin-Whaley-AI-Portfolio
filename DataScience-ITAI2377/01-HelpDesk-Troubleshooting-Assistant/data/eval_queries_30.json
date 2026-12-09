@@ -1,0 +1,247 @@
+[
+  {
+    "query_id": "HQ01",
+    "category": "outlook",
+    "is_demo": true,
+    "demo_index": 1,
+    "query": "Outlook keeps asking for my password ever since the update this morning",
+    "expected_queue": "IT Support",
+    "expected_tags": ["email", "outlook", "authentication", "login"]
+  },
+  {
+    "query_id": "HQ02",
+    "category": "outlook",
+    "is_demo": false,
+    "query": "My work mail shows disconnected at the bottom and nothing new has come in since lunch",
+    "expected_queue": "IT Support",
+    "expected_tags": ["email", "outlook", "sync", "it"]
+  },
+  {
+    "query_id": "HQ03",
+    "category": "outlook",
+    "is_demo": false,
+    "query": "I can't send attachments over 10 megs from my desktop mail client, they just sit in the outbox",
+    "expected_queue": "IT Support",
+    "expected_tags": ["email", "outlook", "mail", "it"]
+  },
+  {
+    "query_id": "HQ04",
+    "category": "vpn",
+    "is_demo": true,
+    "demo_index": 2,
+    "query": "VPN connects but drops every few minutes when I'm working from home",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "vpn", "remote", "it"]
+  },
+  {
+    "query_id": "HQ05",
+    "category": "vpn",
+    "is_demo": false,
+    "query": "I'm remote today and once I sign into the tunnel I can't reach any shared network folders or intranet pages",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "vpn", "dns", "it"]
+  },
+  {
+    "query_id": "HQ06",
+    "category": "vpn",
+    "is_demo": false,
+    "query": "Remote access client gets stuck at 98 percent and says gateway unreachable on my hotel wifi",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "vpn", "connectivity", "it"]
+  },
+  {
+    "query_id": "HQ07",
+    "category": "printer",
+    "is_demo": true,
+    "demo_index": 3,
+    "query": "The office printer shows offline on my laptop but works for everyone else",
+    "expected_queue": "IT Support",
+    "expected_tags": ["hardware", "printer", "windows", "it"]
+  },
+  {
+    "query_id": "HQ08",
+    "category": "printer",
+    "is_demo": false,
+    "query": "Every PDF I send to the 3rd floor copier comes out as pages of random symbols and code",
+    "expected_queue": "IT Support",
+    "expected_tags": ["hardware", "printer", "driver", "it"]
+  },
+  {
+    "query_id": "HQ09",
+    "category": "printer",
+    "is_demo": false,
+    "query": "My badge scan at the hallway multifunction machine won't release the jobs I sent from Word",
+    "expected_queue": "IT Support",
+    "expected_tags": ["hardware", "printer", "queue", "it"]
+  },
+  {
+    "query_id": "HQ10",
+    "category": "password",
+    "is_demo": false,
+    "query": "I just changed my windows login this morning and now my account keeps getting locked every ten minutes",
+    "expected_queue": "IT Support",
+    "expected_tags": ["account", "password", "login", "it"]
+  },
+  {
+    "query_id": "HQ11",
+    "category": "password",
+    "is_demo": false,
+    "query": "My temporary onboarding passphrase expired over the weekend and the self service reset page says user not found",
+    "expected_queue": "IT Support",
+    "expected_tags": ["account", "password", "login", "it"]
+  },
+  {
+    "query_id": "HQ12",
+    "category": "password",
+    "is_demo": false,
+    "query": "My mac desktop still asks for my old login key after I updated my company credentials on the web portal",
+    "expected_queue": "IT Support",
+    "expected_tags": ["account", "password", "macos", "it"]
+  },
+  {
+    "query_id": "HQ13",
+    "category": "mfa",
+    "is_demo": false,
+    "query": "I got a brand new iPhone over the weekend and now I can't get past the two step prompt to sign into work",
+    "expected_queue": "IT Support",
+    "expected_tags": ["login", "mfa", "authentication", "account"]
+  },
+  {
+    "query_id": "HQ14",
+    "category": "mfa",
+    "is_demo": false,
+    "query": "The six digit code from my authenticator app keeps saying invalid even though I type it right away",
+    "expected_queue": "IT Support",
+    "expected_tags": ["login", "mfa", "authentication", "it"]
+  },
+  {
+    "query_id": "HQ15",
+    "category": "mfa",
+    "is_demo": false,
+    "query": "The approval push notification never shows up on my Android phone when I try to open Microsoft 365",
+    "expected_queue": "IT Support",
+    "expected_tags": ["login", "mfa", "authentication", "it"]
+  },
+  {
+    "query_id": "HQ16",
+    "category": "wifi",
+    "is_demo": false,
+    "query": "My laptop connects to the corporate wireless network with a yellow warning icon and says no internet access",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "wifi", "connectivity", "it"]
+  },
+  {
+    "query_id": "HQ17",
+    "category": "wifi",
+    "is_demo": false,
+    "query": "After waking from sleep my ThinkPad can't see the 5GHz office signal at all until I reboot",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "wifi", "hardware", "it"]
+  },
+  {
+    "query_id": "HQ18",
+    "category": "wifi",
+    "is_demo": false,
+    "query": "Building wireless keeps rejecting my company username and says certificate could not be verified",
+    "expected_queue": "IT Support",
+    "expected_tags": ["network", "wifi", "authentication", "it"]
+  },
+  {
+    "query_id": "HQ19",
+    "category": "outages",
+    "is_demo": true,
+    "demo_index": 4,
+    "query": "Our whole team can't log in to the dashboard, server error 500, this is urgent",
+    "expected_queue": "Service Outages and Maintenance",
+    "expected_tags": ["outage", "disruption", "login", "it"]
+  },
+  {
+    "query_id": "HQ20",
+    "category": "outages",
+    "is_demo": false,
+    "query": "All production API endpoints are timing out across the entire organization since 2 PM, nothing will load",
+    "expected_queue": "Service Outages and Maintenance",
+    "expected_tags": ["outage", "disruption", "network", "technical"]
+  },
+  {
+    "query_id": "HQ21",
+    "category": "outages",
+    "is_demo": false,
+    "query": "Cloud database went completely unreachable during the scheduled maintenance window and hasn't come back online",
+    "expected_queue": "Service Outages and Maintenance",
+    "expected_tags": ["outage", "maintenance", "disruption", "it"]
+  },
+  {
+    "query_id": "HQ22",
+    "category": "security",
+    "is_demo": true,
+    "demo_index": 5,
+    "query": "I got an email asking me to confirm my password through a link and I clicked it",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["security", "phishing", "account", "it"]
+  },
+  {
+    "query_id": "HQ23",
+    "category": "security",
+    "is_demo": false,
+    "query": "We spotted unauthorized login attempts from a foreign IP address on an admin account and suspect a data breach",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["security", "data breach", "account", "technical"]
+  },
+  {
+    "query_id": "HQ24",
+    "category": "security",
+    "is_demo": false,
+    "query": "Endpoint antivirus flagged a suspicious trojan executable on a finance workstation and quarantined three files",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["security", "malware", "it", "technical"]
+  },
+  {
+    "query_id": "HQ25",
+    "category": "crashes",
+    "is_demo": false,
+    "query": "The analytics application crashes to desktop every time I try to export a quarterly report to CSV",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["crash", "bug", "technical", "software"]
+  },
+  {
+    "query_id": "HQ26",
+    "category": "crashes",
+    "is_demo": false,
+    "query": "After the latest software patch the project management tool freezes on the loading spinner and throws an unhandled exception",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["crash", "bug", "technical", "update"]
+  },
+  {
+    "query_id": "HQ27",
+    "category": "crashes",
+    "is_demo": false,
+    "query": "PostgreSQL sync connector keeps throwing a fatal memory error and terminating mid-batch",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["crash", "bug", "integration", "technical"]
+  },
+  {
+    "query_id": "HQ28",
+    "category": "performance",
+    "is_demo": false,
+    "query": "Dashboard queries that normally finish in two seconds are taking over a minute since Monday morning",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["performance", "technical", "it", "bug"]
+  },
+  {
+    "query_id": "HQ29",
+    "category": "performance",
+    "is_demo": false,
+    "query": "Workstation CPU stays pinned at 100 percent whenever the cloud sync agent runs in the background",
+    "expected_queue": "Product Support",
+    "expected_tags": ["performance", "product", "technical", "bug"]
+  },
+  {
+    "query_id": "HQ30",
+    "category": "performance",
+    "is_demo": false,
+    "query": "High network latency and severe lag during video calls and screen sharing in the web portal",
+    "expected_queue": "Technical Support",
+    "expected_tags": ["performance", "network", "technical", "it"]
+  }
+]

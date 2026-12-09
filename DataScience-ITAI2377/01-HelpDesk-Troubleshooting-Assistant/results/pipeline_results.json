@@ -1,0 +1,693 @@
+{
+  "raw_rows": 61765,
+  "raw_cols": 16,
+  "en_rows": 28261,
+  "it_queues": [
+    "IT Support",
+    "Product Support",
+    "Service Outages and Maintenance",
+    "Technical Support"
+  ],
+  "scoped_rows": 17893,
+  "supplement_rows": 60,
+  "synthetic_open_pct_hf": 3.96,
+  "sla_medians_before": {
+    "high": 7.99,
+    "low": 72.12,
+    "medium": 24.65
+  },
+  "audit_before": {
+    "pii_strict": {
+      "email": 0,
+      "ipv4": 0,
+      "mac": 0,
+      "phone": 105
+    },
+    "phone_starter_hits": 106,
+    "placeholder_rows": 8944,
+    "unique_placeholder_slots": 20,
+    "markup_rows": 1410,
+    "starts_with_dear_pct": 10.65,
+    "mentions_customer_support_pct": 29.99,
+    "answer_signoff_pct": 1.92
+  },
+  "missing_before_used": {
+    "subject": 12.74,
+    "body": 0.01,
+    "answer": 0.03,
+    "type": 0.0,
+    "queue": 0.0,
+    "priority": 0.0,
+    "version": 41.79,
+    "tag_1": 0.0,
+    "resolution_hours": 3.96,
+    "ticket_age_days": 0.0
+  },
+  "dup_body_before": 2882,
+  "skew_before": {
+    "body_words": 0.552,
+    "resolution_hours": 4.07
+  },
+  "audit_after": {
+    "pii_strict": {
+      "email": 0,
+      "ipv4": 0,
+      "mac": 0,
+      "phone": 0
+    },
+    "phone_starter_hits": 1,
+    "placeholder_rows": 0,
+    "unique_placeholder_slots": 0,
+    "markup_rows": 0,
+    "starts_with_dear_pct": 0.0,
+    "mentions_customer_support_pct": 4.88,
+    "answer_signoff_pct": 0.78,
+    "canonical_tokens_counts": {
+      "[PHONE]": 7413,
+      "[NAME]": 3790,
+      "[ACCOUNT]": 1753,
+      "[REDACTED]": 40,
+      "[EMAIL]": 28
+    }
+  },
+  "drop_summary": {
+    "before_drop": 17893,
+    "dropped_short_body_lt5": 111,
+    "dropped_short_answer_lt10": 337,
+    "dropped_no_tags": 0,
+    "after_length_filter": 17454,
+    "dropped_duplicates_clean": 2815,
+    "usable_hf_rows": 14639
+  },
+  "kb_hf_rows": 14339,
+  "kb_total_rows": 14399,
+  "test_hf_rows": 300,
+  "missing_after_used": {
+    "subject_clean": 0.0,
+    "body_clean": 0.0,
+    "answer_clean": 0.0,
+    "type": 0.0,
+    "queue": 0.0,
+    "priority": 0.0,
+    "version_imputed": 0.0,
+    "tag_1": 0.0,
+    "resolution_hours_imputed": 0.0,
+    "ticket_age_days": 0.0
+  },
+  "kb_imputation_params": {
+    "version_median": 400.0,
+    "resolution_median_by_priority": {
+      "high": 7.97,
+      "low": 72.16,
+      "medium": 24.8
+    }
+  },
+  "unique_tags_kb": 1110,
+  "skew_after": {
+    "body_words_log_scaled": -0.896,
+    "resolution_hours_log_scaled": 0.448
+  },
+  "scaled_check": {
+    "log_text_len_scaled": {
+      "mean": 0.0,
+      "std": 1.0
+    },
+    "resolution_hours_scaled": {
+      "mean": -0.0,
+      "std": 1.0
+    },
+    "ticket_age_scaled": {
+      "mean": 0.0,
+      "std": 1.0
+    },
+    "version_scaled": {
+      "mean": 0.0,
+      "std": 1.0
+    }
+  },
+  "urgency_spearman": {
+    "rho": 0.1284,
+    "p_value": 5.927044746000632e-54,
+    "by_priority": {
+      "mean": {
+        "high": 0.201,
+        "low": 0.111,
+        "medium": 0.135
+      },
+      "median": {
+        "high": 0.1,
+        "low": 0.0,
+        "medium": 0.0
+      }
+    }
+  },
+  "supplement_keyword_alignment": {
+    "password": 10,
+    "mfa": 7,
+    "vpn": 8,
+    "printer": 9,
+    "outlook": 9,
+    "wifi": 9
+  },
+  "device_os_rate_kb": 30.56,
+  "router": {
+    "val_rows": 2880,
+    "majority_floor": 0.454,
+    "accuracy": 0.464,
+    "macro_f1": 0.316,
+    "weighted_f1": 0.408,
+    "balanced_accuracy": 0.385,
+    "balanced_macro_f1": 0.344,
+    "beats_floor": true
+  },
+  "permutation_importance": [
+    {
+      "feature": "urgency_score",
+      "label": "Urgency score",
+      "mean_drop": 0.02791,
+      "std": 0.00735
+    },
+    {
+      "feature": "type_change",
+      "label": "Type: Change",
+      "mean_drop": 0.02323,
+      "std": 0.00572
+    },
+    {
+      "feature": "priority_ord",
+      "label": "Priority (ordinal)",
+      "mean_drop": 0.02272,
+      "std": 0.00518
+    },
+    {
+      "feature": "kw_network_vpn",
+      "label": "KW: Network / VPN",
+      "mean_drop": 0.02039,
+      "std": 0.00524
+    },
+    {
+      "feature": "kw_hardware",
+      "label": "KW: Hardware",
+      "mean_drop": 0.0082,
+      "std": 0.00131
+    },
+    {
+      "feature": "type_problem",
+      "label": "Type: Problem",
+      "mean_drop": 0.00755,
+      "std": 0.00315
+    },
+    {
+      "feature": "type_incident",
+      "label": "Type: Incident",
+      "mean_drop": 0.00578,
+      "std": 0.00297
+    },
+    {
+      "feature": "kw_email",
+      "label": "KW: Email / Outlook",
+      "mean_drop": 0.00435,
+      "std": 0.00054
+    },
+    {
+      "feature": "device_os_flag",
+      "label": "Device / OS flag",
+      "mean_drop": 0.00228,
+      "std": 0.00405
+    },
+    {
+      "feature": "kw_security",
+      "label": "KW: Security",
+      "mean_drop": 0.00164,
+      "std": 0.00279
+    },
+    {
+      "feature": "kw_access",
+      "label": "KW: Access / Auth",
+      "mean_drop": 0.00141,
+      "std": 0.00354
+    },
+    {
+      "feature": "kw_printer",
+      "label": "KW: Printer",
+      "mean_drop": 0.00139,
+      "std": 0.00077
+    },
+    {
+      "feature": "log_text_len_scaled",
+      "label": "Text length (log)",
+      "mean_drop": 0.00106,
+      "std": 0.00364
+    },
+    {
+      "feature": "ticket_age_scaled",
+      "label": "Ticket age (synthetic)",
+      "mean_drop": 0.00045,
+      "std": 0.00069
+    },
+    {
+      "feature": "kw_crash_error",
+      "label": "KW: Crash / Error",
+      "mean_drop": -0.00061,
+      "std": 0.00341
+    },
+    {
+      "feature": "kw_performance",
+      "label": "KW: Performance",
+      "mean_drop": -0.00238,
+      "std": 0.00154
+    },
+    {
+      "feature": "type_request",
+      "label": "Type: Request",
+      "mean_drop": -0.01224,
+      "std": 0.00309
+    }
+  ],
+  "ticket_age_rank": 14,
+  "tfidf_clean_vocab": 51899,
+  "tfidf_clean_fit_s": 0.72,
+  "minilm_concat_encode_s": 87.5,
+  "minilm_field_encode_s": 95.8,
+  "minilm_device": "cpu",
+  "minilm_shape": [
+    14399,
+    384
+  ],
+  "strict_rule_300": {
+    "median_relevant": 115,
+    "share_no_relevant": 0.06,
+    "majority_queue_rate": 0.457
+  },
+  "eval_300": {
+    "Random": {
+      "Recall@1": 0.013,
+      "Recall@3": 0.04,
+      "Recall@5": 0.06,
+      "Recall@10": 0.09,
+      "MRR@10": 0.034,
+      "Top1_category_acc": 0.34
+    },
+    "TF-IDF (raw)": {
+      "Recall@1": 0.327,
+      "Recall@3": 0.483,
+      "Recall@5": 0.537,
+      "Recall@10": 0.63,
+      "MRR@10": 0.421,
+      "Top1_category_acc": 0.663
+    },
+    "TF-IDF (clean)": {
+      "Recall@1": 0.323,
+      "Recall@3": 0.483,
+      "Recall@5": 0.537,
+      "Recall@10": 0.633,
+      "MRR@10": 0.419,
+      "Top1_category_acc": 0.647
+    },
+    "TF-IDF (clean + rerank)": {
+      "Recall@1": 0.323,
+      "Recall@3": 0.487,
+      "Recall@5": 0.543,
+      "Recall@10": 0.623,
+      "MRR@10": 0.418,
+      "Top1_category_acc": 0.647
+    },
+    "MiniLM concat (clean)": {
+      "Recall@1": 0.317,
+      "Recall@3": 0.447,
+      "Recall@5": 0.533,
+      "Recall@10": 0.65,
+      "MRR@10": 0.404,
+      "Top1_category_acc": 0.627
+    },
+    "MiniLM concat (clean + rerank)": {
+      "Recall@1": 0.303,
+      "Recall@3": 0.437,
+      "Recall@5": 0.517,
+      "Recall@10": 0.65,
+      "MRR@10": 0.392,
+      "Top1_category_acc": 0.617
+    },
+    "MiniLM field (clean)": {
+      "Recall@1": 0.357,
+      "Recall@3": 0.507,
+      "Recall@5": 0.563,
+      "Recall@10": 0.663,
+      "MRR@10": 0.448,
+      "Top1_category_acc": 0.677
+    },
+    "MiniLM field (clean + rerank)": {
+      "Recall@1": 0.357,
+      "Recall@3": 0.5,
+      "Recall@5": 0.55,
+      "Recall@10": 0.667,
+      "MRR@10": 0.447,
+      "Top1_category_acc": 0.683
+    }
+  },
+  "bootstrap_ci": {
+    "minilm_field_rr_minus_tfidf_rr_R5": {
+      "diff": 0.0067,
+      "ci_low": -0.0467,
+      "ci_high": 0.06,
+      "clears_zero": false
+    },
+    "minilm_field_rr_minus_tfidf_rr_MRR10": {
+      "diff": 0.0293,
+      "ci_low": -0.0105,
+      "ci_high": 0.0694,
+      "clears_zero": false
+    },
+    "minilm_field_minus_tfidf_clean_R5": {
+      "diff": 0.0267,
+      "ci_low": -0.0233,
+      "ci_high": 0.08,
+      "clears_zero": false
+    },
+    "minilm_field_minus_tfidf_clean_MRR10": {
+      "diff": 0.0294,
+      "ci_low": -0.0098,
+      "ci_high": 0.0697,
+      "clears_zero": false
+    },
+    "minilm_field_minus_concat_R5": {
+      "diff": 0.03,
+      "ci_low": -0.0067,
+      "ci_high": 0.0733,
+      "clears_zero": false
+    },
+    "minilm_field_rr_minus_no_rr_R5": {
+      "diff": -0.0133,
+      "ci_low": -0.03,
+      "ci_high": 0.0,
+      "clears_zero": false
+    }
+  },
+  "lexical_overlap_18q_vs_60supp": {
+    "mean_max_jaccard": 0.109,
+    "median_max_jaccard": 0.097,
+    "overall_mean_jaccard": 0.0117
+  },
+  "eval_30_handwritten": {
+    "TF-IDF (clean)": {
+      "Recall@1": 0.667,
+      "Recall@3": 0.867,
+      "Recall@5": 0.9,
+      "MRR@10": 0.751,
+      "Top1_category_acc": 0.667
+    },
+    "TF-IDF (clean + rerank)": {
+      "Recall@1": 0.733,
+      "Recall@3": 0.9,
+      "Recall@5": 0.933,
+      "MRR@10": 0.82,
+      "Top1_category_acc": 0.567
+    },
+    "MiniLM field (clean)": {
+      "Recall@1": 0.933,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@10": 0.967,
+      "Top1_category_acc": 0.667
+    },
+    "MiniLM field (clean + rerank)": {
+      "Recall@1": 0.933,
+      "Recall@3": 1.0,
+      "Recall@5": 1.0,
+      "MRR@10": 0.961,
+      "Top1_category_acc": 0.7
+    }
+  },
+  "redaction_tests": {
+    "injected_masked": 60,
+    "injected_total": 60,
+    "injected_recall_pct": 100.0,
+    "clean_changed": 0,
+    "clean_total": 200,
+    "clean_fp_pct": 0.0,
+    "fp_examples": []
+  },
+  "latency_ms_cpu": {
+    "minilm_mean_ms": 17.16,
+    "minilm_p95_ms": 18.52,
+    "tfidf_mean_ms": 19.4,
+    "tfidf_p95_ms": 24.1,
+    "under_1000ms": true
+  },
+  "edge_case_tests": {
+    "empty_handled": true,
+    "pii_query_redacted": "My laptop [IP] won't connect to VPN, email [EMAIL] or call [PHONE]"
+  },
+  "error_analysis_20": {
+    "counts": {
+      "vocabulary gap": 6,
+      "wrong queue": 6,
+      "no relevant ticket": 3,
+      "boilerplate match": 5
+    },
+    "cases": [
+      {
+        "test_idx": 17,
+        "query": "support for enhancing investment data analytics",
+        "true_queue": "Technical Support",
+        "true_tag1": "Technical",
+        "n_relevant_kb": 92,
+        "top1_queue": "IT Support",
+        "top1_tag1": "Feature",
+        "top1_subject": "enhancing investment data analysis",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.80, tag Jaccard 0.33)."
+      },
+      {
+        "test_idx": 19,
+        "query": "assistance with security breach issue",
+        "true_queue": "Product Support",
+        "true_tag1": "Security",
+        "n_relevant_kb": 342,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Security",
+        "top1_subject": "assistance with security breach incident",
+        "error_category": "wrong queue",
+        "note": "Right topic (Security), routed to Technical Support instead of Product Support."
+      },
+      {
+        "test_idx": 33,
+        "query": "issue detected in data analytics platform",
+        "true_queue": "Technical Support",
+        "true_tag1": "Performance",
+        "n_relevant_kb": 3,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Technical",
+        "top1_subject": "reported issue with data analytics platform",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.80, tag Jaccard 0.07)."
+      },
+      {
+        "test_idx": 47,
+        "query": "request for updating digital marketing tools",
+        "true_queue": "IT Support",
+        "true_tag1": "Product",
+        "n_relevant_kb": 0,
+        "top1_queue": "IT Support",
+        "top1_tag1": "Feedback",
+        "top1_subject": "support request for updating digital marketing tools",
+        "error_category": "no relevant ticket",
+        "note": "Zero KB tickets satisfy queue + tag_1 + Jaccard >= 0.5."
+      },
+      {
+        "test_idx": 107,
+        "query": "current inaccessibility of digital marketing materials",
+        "true_queue": "Technical Support",
+        "true_tag1": "Technical",
+        "n_relevant_kb": 1,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Technical",
+        "top1_subject": "current accessibility issues with digital marketing materials",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.80, tag Jaccard 0.22)."
+      },
+      {
+        "test_idx": 109,
+        "query": "enhancing investment strategy analytics capabilities",
+        "true_queue": "IT Support",
+        "true_tag1": "Feature",
+        "n_relevant_kb": 4,
+        "top1_queue": "IT Support",
+        "top1_tag1": "Feature",
+        "top1_subject": "enhancing investment strategy analytics tools",
+        "error_category": "boilerplate match",
+        "note": "Short or generic phrasing matched a broad support template."
+      },
+      {
+        "test_idx": 130,
+        "query": "request for investment support",
+        "true_queue": "Technical Support",
+        "true_tag1": "Performance",
+        "n_relevant_kb": 145,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Feedback",
+        "top1_subject": "request for investment assistance",
+        "error_category": "boilerplate match",
+        "note": "Short or generic phrasing matched a broad support template."
+      },
+      {
+        "test_idx": 145,
+        "query": "problem with software efficiency",
+        "true_queue": "IT Support",
+        "true_tag1": "Performance",
+        "n_relevant_kb": 131,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Performance",
+        "top1_subject": "problem with software efficiency",
+        "error_category": "wrong queue",
+        "note": "Right topic (Performance), routed to Product Support instead of IT Support."
+      },
+      {
+        "test_idx": 147,
+        "query": "support for data analytics tools",
+        "true_queue": "Product Support",
+        "true_tag1": "Support",
+        "n_relevant_kb": 0,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Feature",
+        "top1_subject": "support needed for data analytics tools",
+        "error_category": "no relevant ticket",
+        "note": "Zero KB tickets satisfy queue + tag_1 + Jaccard >= 0.5."
+      },
+      {
+        "test_idx": 168,
+        "query": "effective security measures for medical data in a hospital setting",
+        "true_queue": "Product Support",
+        "true_tag1": "Security",
+        "n_relevant_kb": 390,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Security",
+        "top1_subject": "enhancing security for medical data in hospital settings",
+        "error_category": "wrong queue",
+        "note": "Right topic (Security), routed to Technical Support instead of Product Support."
+      },
+      {
+        "test_idx": 182,
+        "query": "inquiry about medical data security practices and compliance",
+        "true_queue": "Technical Support",
+        "true_tag1": "Security",
+        "n_relevant_kb": 613,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Security",
+        "top1_subject": "medical data security and compliance inquiry",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.86, tag Jaccard 0.22)."
+      },
+      {
+        "test_idx": 192,
+        "query": "interruption in data analytics platform",
+        "true_queue": "Technical Support",
+        "true_tag1": "Outage",
+        "n_relevant_kb": 63,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Disruption",
+        "top1_subject": "analytics system disruption",
+        "error_category": "boilerplate match",
+        "note": "Short or generic phrasing matched a broad support template."
+      },
+      {
+        "test_idx": 196,
+        "query": "boosting brand growth online",
+        "true_queue": "IT Support",
+        "true_tag1": "Feedback",
+        "n_relevant_kb": 103,
+        "top1_queue": "IT Support",
+        "top1_tag1": "Customer",
+        "top1_subject": "boosting brand growth online today",
+        "error_category": "boilerplate match",
+        "note": "Short or generic phrasing matched a broad support template."
+      },
+      {
+        "test_idx": 198,
+        "query": "a significant data discrepancy has been observed in the investment analytics system, which is impacting the ac",
+        "true_queue": "Product Support",
+        "true_tag1": "Bug",
+        "n_relevant_kb": 534,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Disruption",
+        "top1_subject": "data discrepancies in investment analytics reported",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.47, tag Jaccard 0.00)."
+      },
+      {
+        "test_idx": 214,
+        "query": "guidance on securing medical data on lenovo",
+        "true_queue": "Technical Support",
+        "true_tag1": "Security",
+        "n_relevant_kb": 632,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Security",
+        "top1_subject": "security measures for medical data on laptops",
+        "error_category": "wrong queue",
+        "note": "Right topic (Security), routed to Product Support instead of Technical Support."
+      },
+      {
+        "test_idx": 220,
+        "query": "request for guidance on h2o.ai integration with microsoft word for investment analysis",
+        "true_queue": "Technical Support",
+        "true_tag1": "Guidance",
+        "n_relevant_kb": 0,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Product",
+        "top1_subject": "seeking assistance for h2o.ai and azure integration",
+        "error_category": "no relevant ticket",
+        "note": "Zero KB tickets satisfy queue + tag_1 + Jaccard >= 0.5."
+      },
+      {
+        "test_idx": 225,
+        "query": "support request: issue with website traffic",
+        "true_queue": "Technical Support",
+        "true_tag1": "Technical",
+        "n_relevant_kb": 17,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Technical",
+        "top1_subject": "problem concerning website traffic",
+        "error_category": "boilerplate match",
+        "note": "Short or generic phrasing matched a broad support template."
+      },
+      {
+        "test_idx": 248,
+        "query": "performance concerns in saas application",
+        "true_queue": "Product Support",
+        "true_tag1": "Performance",
+        "n_relevant_kb": 2,
+        "top1_queue": "Technical Support",
+        "top1_tag1": "Performance",
+        "top1_subject": "concerns regarding performance of saas application",
+        "error_category": "wrong queue",
+        "note": "Right topic (Performance), routed to Technical Support instead of Product Support."
+      },
+      {
+        "test_idx": 264,
+        "query": "security strategies for medical data protection",
+        "true_queue": "Product Support",
+        "true_tag1": "Security",
+        "n_relevant_kb": 3,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Security",
+        "top1_subject": "enhance security for medical data protection",
+        "error_category": "vocabulary gap",
+        "note": "Query wording diverged from KB tickets (token overlap 0.80, tag Jaccard 0.10)."
+      },
+      {
+        "test_idx": 266,
+        "query": "issue with campaign metrics tracking",
+        "true_queue": "Technical Support",
+        "true_tag1": "Technical",
+        "n_relevant_kb": 144,
+        "top1_queue": "Product Support",
+        "top1_tag1": "Technical",
+        "top1_subject": "problem with tracking campaign metrics identified",
+        "error_category": "wrong queue",
+        "note": "Right topic (Technical), routed to Product Support instead of Technical Support."
+      }
+    ]
+  },
+  "ram_used_gb": 2.65,
+  "total_runtime_s": 206.3
+}

@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+datasets>=2.18
+sentence-transformers>=2.6
+torch>=2.2
+transformers>=4.40
+tensorflow>=2.16
+tensorflow-datasets>=4.9
+nltk>=3.8
+gensim>=4.3
+ipywidgets>=8.0
+Pillow>=10.0
+requests>=2.31

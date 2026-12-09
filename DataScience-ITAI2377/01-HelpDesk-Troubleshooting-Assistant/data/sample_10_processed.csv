@@ -1,0 +1,11 @@
+ticket_id,source,queue,queue_id,type,priority,priority_ord,subject_clean,body_words_clean,log_text_len_scaled,resolution_hours_imputed,resolution_hours_scaled,is_open,version_imputed,version_missing_flag,ticket_age_days,ticket_age_scaled
+1,hf,Technical Support,3,Incident,medium,1,report on data breach due to potential misconfiguration in aws,101,1.1627803557647474,18.24,0.07444748663848014,0,400.0,1,15.6,-1.6497877131668304
+2,hf,Service Outages and Maintenance,2,Request,high,2,i am seeking your guidance on securing medical data while,77,0.7643459707677847,13.92,-0.20308551132394123,0,400.0,0,372.2,0.6151130274048306
+3,hf,Technical Support,3,Request,low,0,seeking advice on securing medical data in hospital systems,14,-1.6842953615789689,58.25,1.3020356903483903,0,400.0,1,468.5,1.226750552130156
+4,hf,IT Support,0,Change,high,2,improve data analytics support tools,68,0.5822530203790918,7.4,-0.8300678888691404,0,400.0,0,490.0,1.3633051396856544
+5,hf,Technical Support,3,Incident,high,2,project information vanished unexpectedly today,23,-0.9862307076461043,6.14,-1.0074424204194756,0,400.0,1,213.1,-0.39539092050585717
+6,hf,Product Support,1,Problem,high,2,campaign efficiency issues linked to algorithm,28,-0.7051623439842482,5.15,-1.170346802410515,0,400.0,1,315.1,0.2524494483620887
+7,hf,Service Outages and Maintenance,2,Incident,high,2,unanticipated data loss during analytics processing,54,0.245441921797507,5.91,-1.0431785582566409,0,400.0,1,423.4,0.9403034870718778
+14340,synthetic_kb,IT Support,0,Incident,high,2,repeated active directory account lockout after domain credential rotation,45,-0.019956926015583864,7.97,-0.7584125915543347,1,51.0,0,403.1,0.8113705509148262
+14341,synthetic_kb,IT Support,0,Request,medium,1,self-service credential reset portal rejects new hire account,35,-0.38402076125142937,20.44,0.1926108853679695,0,51.0,0,502.4,1.4420622041362672
+14342,synthetic_kb,IT Support,0,Incident,medium,1,macos login keychain out of sync with updated corporate identity,36,-0.3433269149816984,19.54,0.14580678202367067,0,51.0,0,226.0,-0.3134581679725581

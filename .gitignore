@@ -1,0 +1,28 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+
+# Large cached datasets / model weights / embeddings
+cache/
+*.npy
+*.parquet
+*.safetensors
+*.bin
+*.pt
+*.h5
+vgsales.csv
+itai2377-datasets/
+
+# OS / temporary build files
+.DS_Store
+Thumbs.db
+edge_profile/
+_staging/

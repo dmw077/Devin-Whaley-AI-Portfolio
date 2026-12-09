@@ -83,7 +83,15 @@ All numbers below come from the verified Google Colab T4 GPU run ([open notebook
 - **Boilerplate hides semantic signal:** Stripping `"Dear Customer Support"` greetings and `<br>` tags plus encoding subject and body separately made MiniLM overtake TF-IDF on both query sets.
 - **Test for lexical-overlap bias:** Checking Jaccard overlap (`0.109`) between the 30 hand-written evaluation queries and the 60 supplement tickets gave an honest test of semantic search instead of inflated exact-word matching.
 - **Include a negative-control feature:** Watching synthetic random `ticket_age_scaled` land near zero in permutation importance verified the evaluation pipeline wasn't overfitting.
-- **Guard regexes against domain strings:** Unanchored IPv4 regexes corrupt software version numbers like `10.0.19045.3803`; negative lookbehind/lookahead guards brought false positives to `0 / 200`.
+- **Guard regexes against domain strings:** Unanchored IPv4 regexes corrupted software version numbers in 5% of clean technical sentences; adding lookbehind/lookahead guards dropped false positives to `0 / 200` while keeping `60 / 60` real PII redactions.
+
+## Post-Submission Critique & V2 Refinements
+
+After reviewing the completed prototype and instructor feedback, three preprocessing and tuning choices stand out for the next iteration (kept documented here rather than silently altered so the numbers above stay matched to the verified Colab run):
+
+1. **Stop median-imputing `version`:** Roughly 42% of `version` values were missing, and filling them with a median (`400`) invents a version number no real ticket ever had. V2 will keep only the `version_missing` indicator flag and drop the imputed numeric value.
+2. **Drop the synthetic SLA timing layer:** Generating synthetic timestamps and resolution hours only to impute gaps and scale them adds cleanup work for invented fields that retrieval never uses. Dropping those columns and stating why is cleaner.
+3. **Tune the re-rank weight on a validation split:** Fixing `0.9 / 0.1` upfront avoided test leakage, but the fixed 0.1 keyword weight slightly hurt MiniLM recall on the Tier 1 queries (`0.933 -> 0.900`). Tuning the blend weight on a separate validation split lets the data decide whether re-ranking helps or should be set to `0`.
 
 ---
 
